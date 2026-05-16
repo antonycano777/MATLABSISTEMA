@@ -1,0 +1,18 @@
+insert into usuario (ESTADO,USUARIO,CONTRASENA) values(1, "armando", "12345");
+insert into usuario (ESTADO,USUARIO,CONTRASENA) values(1, "Emily", "321654");
+insert into usuario (ESTADO,USUARIO,CONTRASENA) values(1, "Marie", "789456");
+select * from usuario;
+
+update usuario set CONTRASENA="753" where ID_USUARIO=2;
+update usuario set CONTRASENA="1245", USUARIO="Ana" where ID_USUARIO=2;
+select * from usuario;
+
+delete from usuario where ID_USUARIO=3;
+select * from usuario;
+
+insert into dato(ESTADO,VALOR_X,VALOR_Y,ID_USUARIO) values (1, 76,56,1);
+insert into dato(ESTADO,VALOR_X,VALOR_Y,ID_USUARIO) values (1, 4,34,1);
+insert into dato(ESTADO,VALOR_X,VALOR_Y,ID_USUARIO) values (1, 56,2,1);
+insert into dato(ESTADO,VALOR_X,VALOR_Y,ID_USUARIO) values (1, 45,12,1);
+insert into dato(ESTADO,VALOR_X,VALOR_Y,ID_USUARIO) values (1, 54,23,1);
+select * from dato;
